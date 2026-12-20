@@ -1,2 +1,4 @@
-# colonyFarming
-Colony Farming is a game in development with the goal of keeping some space colonists alive by managing a farm and keeping them all fed. If the entire population dies, then you lose. This repository is where you can learn more about the game, communicate with other people, and stay updated about the game's development.
+# Pixel Farming
+Pixel Farming was a game where you had to manage and build a farm on the moon, manage resources, and keep your colonists alive.
+
+Project has been archived because it's not being maintained, check out the sequel, [Pixel Farming 2](https://github.com/Ursa-Minor-Studios/PixelFarming2).
